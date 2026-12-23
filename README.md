@@ -1,11 +1,11 @@
 # Alpenmeister S v2 Controller
 also known as Meisterbox S
 
-![A closed leverless controller with a shell printed in black. The controller has a lid with a embossed logo. The shell has two clasps for closing. The controller itself has 14 black or white buttons with low profile keycaps.](https://github.com/AlpenmeisterCustoms/AlpenmeisterS-v2/blob/main/pictures/meisterboxSv2_closed_front.png "Overview of the Alpenmeister S v2 Controller")
-![A open leverless controller with a shell printed in black. The controller has a lid with a embossed logo. The shell has two clasps for closing. The controller itself has 14 black or white buttons with low profile keycaps.](https://github.com/AlpenmeisterCustoms/AlpenmeisterS-v2/blob/main/pictures/meisterboxSv2_open_front.png "Overview of the Alpenmeister S v2 Controller")
+![A closed leverless controller with a shell printed in black. The controller has a lid with a embossed logo. The shell has two clasps for closing. The controller itself has 14 black or white buttons with low profile keycaps.](https://github.com/ALPNMSTR/AlpenmeisterS-v2/blob/main/pictures/meisterboxSv2_closed_front.png "Overview of the Alpenmeister S v2 Controller")
+![A open leverless controller with a shell printed in black. The controller has a lid with a embossed logo. The shell has two clasps for closing. The controller itself has 14 black or white buttons with low profile keycaps.](https://github.com/ALPNMSTR/AlpenmeisterS-v2/blob/main/pictures/meisterboxSv2_open_front.png "Overview of the Alpenmeister S v2 Controller")
 
-Alpenmeister S v2 Controller is licensed under [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/)  
-Free to build and modify for personal use. If you want to sell this design, please contact me.
+Alpenmeister S v2 Controller (except the case) is licensed under [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/)  
+Free to build and modify for personal use. If you want to sell this design, please contact me. The case has a different license, see [More licensing](#more-licensing).
 
 The goal here was to build a controller that is pocket sized, great for travelling (to locals) and that is, unlike most "box-controllers", an actual box. You can just wrap your USB cable around it and put it in your pocket, because it's barely larger than a large smartphone and weighs just below 200g.
 
@@ -21,7 +21,7 @@ The repository contains five STLs in the `stls_to_print` folder which you'll nee
 * 1x `knochenv2-bottom.stl`: the bottom of the shell
 * 1x `knochenv2-top.stl`: the top of the shell
 * 2x `knochenv2-pin.stl`: the pin used for the locking mechanism
-* 2x `knochenv2-hinge.stl`: the rearhinges
+* 2x `knochenv2-hinge.stl`: the rear hinges
 * 2x `knochenv2-clasp.stl`: the clasp to securely close the box
 
 You might need to orient the items on your print bed. You should be even able to print this on the print bed of a small 180mmx180mmx180mm printer. This build has been tested in PLA and PETG. Our recommendation is using PETG if you can, since that would make sure your controller won't warp when exposed to heat or become brittle because of sun exposure. If you use this controller to travel, those might be some conditions it might get exposed to.
@@ -35,7 +35,7 @@ You can find the files necessary to order the PCB in `pcb/`. Ordering the PCBs w
 ### How to Order the PCBs
 1. Go to JLCPCB.com
 2. Click on "Order now"
-3. Click on "Add gerber file" and choose "MeisterboxS_gerber.zip"
+3. Click on "Add gerber file" and choose "AlpenmeisterSv2_gerber.zip"
 4. Use the default options (see reference at the end of these instructions), except those mentioned here:
     - PCB Color: choose your color, we would recommend black
     - Surface Finish: HASL, we would recommend LeadFree
@@ -50,7 +50,7 @@ You can find the files necessary to order the PCB in `pcb/`. Ordering the PCBs w
 
 7. Click "Next"
 8. Click "Next"
-9. Click "Add BOM" File and choose "AlpenmeisterSv2_bom.csv", then click "Add CPL File" and choose "AlpenmeisterSv2_CPL.csv". Then click "Process BOM & CPL"
+9. Click "Add BOM" File and choose "AlpenmeisterSv2_bom.csv", then click "Add CPL File" and choose "AlpenmeisterSv2_cpl.csv". Then click "Process BOM & CPL"
 10. You will then be presented with the components that are used on the board, they should be in stock and selected. Only then click "Next". Do not proceed if some are missing and you don't know what they do.
 11. You might then see a prompt saying "The system detects components that may be offset from the PCB, does it try to automatically align it?" (sic). Click "Cancel".
 13. You'll be in your cart. Select the PCB we just configured and then go through the "Secure Checkout"
@@ -99,7 +99,7 @@ You'll need some other hardware to assemble the whole controller:
 
 ## Assembly
 
-1. Flash firmware onto board. Follow [these instructions](https://gp2040-ce.info/installation/). Use [this firmware](https://github.com/AlpenmeisterCustoms/GP2040-CE/actions/runs/19237635402/artifacts/4521340374).
+1. Flash firmware onto board. Follow [these instructions](https://gp2040-ce.info/installation/). Use `GP2040-CE_0.7.12_AlpenmeisterS.uf2` from [this release](https://github.com/ALPNMSTR/GP2040-CE/releases/tag/v0.7.12-alpenmeister).
 2. Solder hotswap sockets to board.
 3. Insert heat inserts into case.
 4. Put 1.5mm filament through case and hinges + clasps, cut off excess filament. Put in the pins.
@@ -111,7 +111,7 @@ You'll need some other hardware to assemble the whole controller:
 
 ## More licensing
 
-Alpenmeister S v2 Controller is licensed under [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/)  
+Alpenmeister S v2 Controller (except the case) is licensed under [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/)  
 Free to build and modify for personal use. If you want to sell this design, please contact me.  
 Alpenmeister S v2 Controller "case" (the STL files) is licensed under [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/)    
 It is based on "[Parametric Box v2 (single clasp)](https://www.printables.com/model/540605-parametric-box-v2-single-clasp)" and was modified accordingly.
@@ -119,5 +119,5 @@ It is based on "[Parametric Box v2 (single clasp)](https://www.printables.com/mo
 
 ## Contact
 
-You can find me (@alpen.meister) on the [Open Stick Community Discord](https://discord.gg/JqK6K5tu).
+You can find me (@ALPNMSTR) on the [Open Stick Community Discord](https://discord.gg/k2pxhke7q8).
 Or on [Alpenmeister.com](https://alpenmeister.com/en/)
